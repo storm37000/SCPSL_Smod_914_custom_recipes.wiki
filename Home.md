@@ -17,7 +17,7 @@ For example `SENIOR_GUARD_KEYCARD__VERY_FINE: MTF_LIEUTENANT_KEYCARD,-1` will ma
 -
 the item name and the Knob setting name are separated by 2 underscores ( __ ).
 After the :  you can use either a numeric itemID or an item name (refer to 914.txt).
-List of itemIDs are in the #resources channel or a list of item names are in your `914.txt`.
+List of itemIDs are in the #resources channel on the SMOD discord or a list of item names are in your `914.txt`.
 -
 =============List of Knob setting names=============
 ```
