@@ -1,7 +1,7 @@
 Welcome to the SCPSL_Smod_914_custom_recipes wiki!
 
 Adding in ANY config line overrides all the vanilla recipes for that item and knob setting and will replace it with the ones given by you.
-Don't know what to change or what the default recipes are? Look for the `914.txt` in the same folder as your scpsl.exe ! (A round MUST have started at least once for the file to generate.)
+Don't know what to change or what the default recipes are? Look for the `914.txt` in the same folder as your scpsl.exe ! (the server MUST have started at least once for the file to generate.)
 **EVERYTHING IS CASE SENSITIVE**
 -
 =============Config Options Example=============
